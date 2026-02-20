@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Tajawal', sans-serif;
+}
+
+body {
+    background-color: #f6f8f7;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #1a7e53; 
+    color: white;
+    width: 100%;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav-container {
+    max-width: 1200px; 
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+}
+
+.name-a {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 500;
+    text-decoration: none;
+    color: white;
+}
+
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex; 
+    gap: 25px; 
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    transition: opacity 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 0.8;
+}
+/* Surah Grid */
+.surah-container {
+    width: 90%;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+/* Card */
+.surah-card {
+    background-color: #fff;
+    border-radius: 14px;
+    padding: 22px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.surah-card a {
+    color: #1e8b57;
+    font-size: 20px;
+    margin-bottom: 8px;
+    text-decoration: none;
+    font-weight: 900;
+}
+
+.surah-card span {
+    font-size: 14px;
+    color: #777;
+}
+
+.surah-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+.name-a{
+    text-decoration: none;
+    color: white;
+}
+
+.text-home{
+    margin-top: 35px;
+    display: flex;
+    justify-content: center;
+}

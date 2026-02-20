@@ -1,0 +1,157 @@
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #f8f9fa;
+    font-family: 'Cairo', sans-serif;
+    color: #333;
+    direction: rtl;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.surah-title {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.surah-title h1 {
+    font-size: 24px;
+    color: #2e3b4e;
+    margin: 0 10px 0 0;
+}
+
+.surah-title svg {
+    width: 28px;
+    height: 28px;
+    fill: #27ae60;
+}
+
+.info-box {
+    border: 1px solid #27ae60;
+    border-radius: 8px;
+    background-color: #f1f8f4;
+    margin-bottom: 30px;
+    overflow: hidden;
+}
+
+.info-header {
+    background-color: transparent;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    color: #27ae60;
+    font-weight: bold;
+    border-bottom: 1px solid #c8e6d1;
+}
+
+.info-header svg {
+    width: 24px;
+    height: 24px;
+    fill: #27ae60;
+    margin-left: 10px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 20px;
+    gap: 15px;
+}
+
+.info-item {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    font-size: 14px;
+    color: #2e3b4e;
+    font-weight: 600;
+}
+
+.info-item svg {
+    width: 18px;
+    height: 18px;
+    fill: #27ae60;
+    margin-right: 8px;
+}
+
+.toolbar {
+    background-color: #f2f4f6;
+    border: 1px solid #c8cdd4;
+    padding: 15px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+    border-radius: 4px;
+}
+
+
+.quran-text {
+    padding: 50px 20px;
+    text-align: center;
+    font-size: 28px;
+    line-height: 2.5;
+    color: #2e3b4e;
+}
+
+.next-surah {
+    background-color: #f2f4f6;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.next-surah a {
+    color: #27ae60;
+    text-decoration: none;
+}
+
+.faq-section {
+    margin-top: 50px;
+}
+
+.card {
+    background-color: #f2f4f6;
+    border: 1px solid #c8cdd4;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+}
+
+.card-header h2 {
+    font-size: 18px;
+    color: #7f8fa4;
+    margin: 0;
+}
+
+.book-icon {
+    width: 24px;
+    height: 24px;
+    fill: #7f8fa4;
+}
+
+.separator {
+    height: 1px;
+    background-color: #d1d5db;
+    margin: 0 20px;
+}
+
+.card-body {
+    padding: 15px 20px;
+    line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+    .info-grid { grid-template-columns: 1fr; }
+    .toolbar { flex-direction: column; align-items: flex-end; gap: 10px; }
+}
